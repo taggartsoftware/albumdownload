@@ -67,6 +67,18 @@ a:hover {
   text-decoration: underline;
 }
 
+.inline-icon-phrase {
+  white-space: nowrap;
+}
+
+.inline-icon {
+  width: 1.1em;
+  height: 1.1em;
+  vertical-align: -0.18em;
+  margin-right: 0.25em;
+  display: inline-block;
+}
+
 code {
   font-family: var(--font-mono);
   font-size: 0.9em;
